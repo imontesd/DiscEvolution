@@ -1,0 +1,13 @@
+# (Hof, 2026-12-11) Multiplicity of giant-planet hosts in the California Legacy Survey (719 stars).
+# DERIVED SUMMARY, RAW COUNTS (NOT completeness-corrected: a second, lower-K planet is less complete than the first,
+# so n_hosts_ge2 is a LOWER limit on the true number of multi-giant hosts). Computed by us from
+# legacy_tables/planet_list.csv of the CLSII repository (github.com/leerosenthalj/CLSII, commit
+# efeb129a274c755757a3b5e0592b345bb5719f90), keeping the objects that their Notebook_Statistics.ipynb treats as planets
+# (status not N, A, R, S, SS; finite mass): 178 planets around 116 stars. Fulton et al. (2021) give no multi-giant
+# count themselves (single vs multi-giant systems are deferred to a later paper, p. 9).
+# Columns: selection label; M sin i range [MJ] (30-6000 Mearth = 0.0944-18.88 MJ); a range [au]; number of planets,
+# of host stars, of hosts with >= 2 and >= 3 such planets.
+selection,msini_lo_MJ,msini_hi_MJ,a_lo_au,a_hi_au,n_planets,n_hosts,n_hosts_ge2,n_hosts_ge3
+"30-6000 Mearth, 0.03-30 au (Fulton Fig. 2 range)",0.09439,18.878,0.03,30,135,97,31,5
+">= 0.3 MJ, 0.03-30 au",0.3,18.878,0.03,30,117,84,28,4
+"30-6000 Mearth, 0.03-5 au",0.09439,18.878,0.03,5,116,91,20,4
