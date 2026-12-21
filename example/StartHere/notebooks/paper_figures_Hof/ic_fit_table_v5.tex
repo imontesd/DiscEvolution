@@ -1,0 +1,27 @@
+% needs \usepackage{booktabs}
+\begin{table}
+\centering
+\caption{Malanga et al. (2026) Eq.~7 fitted to our 500 sampled initial conditions,
+$\log q = \log q' + \lambda_q \log(M_\star/0.3\,M_\odot) + \mathcal{N}(0,\sigma_q)$, by ordinary least squares.
+Recovered values are given with $1\sigma$ standard errors; Malanga et al. (2026) values are the Table~2 (MHD wind)
+posterior medians with 16th--84th percentile errors. $\log q'$ and $\lambda_q$ are tested with two-sided Student $t$-tests
+and $\sigma_q$ with a two-sided $\chi^2$ variance test, each with $N-2$ degrees of freedom (subscripts).}
+\label{tab:ic_fit}
+\begin{tabular}{llcccc}
+\toprule
+Quantity & Parameter & This work & Malanga et al. (2026) & Test statistic & $p$ \\
+\midrule
+$M_0$ ($M_\odot$)      & $\log q'$          & $-2.282\pm0.018$ & $-2.3\pm0.2$ & $t_{498} = +1.01$ & $0.31$ \\
+                       & $\lambda_q$        & $2.039\pm0.057$ & $2.0\pm0.2$ & $t_{498} = +0.68$ & $0.50$ \\
+                       & $\sigma_q$ (dex)   & $0.391\pm0.012$ & $0.4\pm0.1$ & $\chi^2_{498} = 476$ & $0.50$ \\
+\midrule
+$R_0$ (au)             & $\log q'$          & $+0.731\pm0.026$ & $0.7\pm0.2$ & $t_{498} = +1.20$ & $0.23$ \\
+                       & $\lambda_q$        & $1.037\pm0.085$ & $1.0\pm0.3$ & $t_{498} = +0.44$ & $0.66$ \\
+                       & $\sigma_q$ (dex)   & $0.586\pm0.019$ & $0.6^{+0.2}_{-0.1}$ & $\chi^2_{498} = 474$ & $0.46$ \\
+\midrule
+$\alpha$               & $\log q'$          & $-3.407\pm0.005$ & $-3.4^{+0.2}_{-0.1}$ & $t_{498} = -1.64$ & $0.10$ \\
+                       & $\lambda_q$        & $2.020\pm0.015$ & $2.0\pm0.3$ & $t_{498} = +1.36$ & $0.18$ \\
+                       & $\sigma_q$ (dex)   & $0.102\pm0.003$ & $0.1^{+0.2}_{-0.1}$ & $\chi^2_{498} = 513$ & $0.62$ \\
+\bottomrule
+\end{tabular}
+\end{table}
